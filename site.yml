@@ -1,0 +1,3 @@
+---
+- import_playbook: playbooks/splunk-install.yml
+- import_playbook: playbooks/health-check.yml

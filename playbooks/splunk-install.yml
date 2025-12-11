@@ -1,0 +1,11 @@
+---
+- name: Install and Configure Splunk
+  hosts: splunk_servers
+  become: yes
+  gather_facts: yes
+
+  roles:
+    - role: common
+    - role: network
+    - role: security
+    - role: splunk

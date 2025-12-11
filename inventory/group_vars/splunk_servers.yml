@@ -1,0 +1,8 @@
+---
+splunk_admin_password: "ChangeMe@123"
+splunk_version: "9.4.0"
+splunk_license_master: localhost
+dns_servers:
+  - 8.8.8.8
+  - 8.8.4.4
+system_timezone: UTC
